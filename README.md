@@ -97,12 +97,10 @@ print(f"Input: {np.array([1, 1])}, Predicted: {predict_matrix(np.array([1, 1]), 
 plt.show()
 
 ```
+
 <H3>OUTPUT:</H3>
 
-
 <img width="1407" height="632" alt="image" src="https://github.com/user-attachments/assets/460597f9-e457-4710-870e-cdeccb2a44d2" />
-
-
 <img width="535" height="122" alt="image" src="https://github.com/user-attachments/assets/c6dbe7dc-9912-4969-802b-48fe3d88d1aa" />
 
 
